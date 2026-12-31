@@ -1,31 +1,29 @@
-Virat Stats Analysis
+# Virat Kohli · Cricket performance dashboard
 
-Overview
-This project analyzes cricket statistics related to Virat Kohli, providing insights into his performance across different formats, years. The analysis is conducted using Power BI, leveraging its data visualization and interactive dashboard capabilities.
+**Power BI · Test · ODI · T20**
 
-Features
-Comprehensive Analysis: Covers performance in Test, ODI, and T20 formats.
-Visual Dashboards: Includes charts, graphs, and tables for intuitive insights.
-Filterable Data: Allows users to explore performance based on Years
+Explore how Virat Kohli’s scoring changed across years and formats. The dashboard brings runs, centuries, half-centuries, batting average and strike rate into one report.
 
-Key Metrics:
-Total Runs
-Centuries and Half-Centuries
-Strike Rates and Averages
+## Open the report
 
-Requirements
-Software: Power BI Desktop or Power BI Service
-Dataset: The project requires the cricket statistics dataset (included in the .pbix file).
-System: Ensure your system meets the minimum requirements to run Power BI.
-Setup Instructions
-Download and install Power BI Desktop.
-Open the .pbix file in Power BI Desktop.
-Explore the interactive dashboards and customize filters to analyze specific aspects of Virat Kohli’s performance.
+1. Download the `.pbix` file from this repository.
+2. Open it in Power BI Desktop. The report includes the dataset.
+3. Select a year with the slicer and explore the report tabs. Clear the filter to return to the full period.
 
-Usage
-Dashboards: Navigate through the available tabs to explore different analyses.
-Filters: Use slicers and dropdowns for tailored views of the data.
-Export: Export reports or share insights as needed.
+## A comparison to try
+
+Pick two years and compare the same format in both. Did the year with more runs also have a higher strike rate?
+
+| Metric | What it tells you |
+| --- | --- |
+| Runs | Total scoring volume |
+| Centuries and half-centuries | Frequency of milestone innings |
+| Batting average | Runs per dismissal |
+| Strike rate | Runs per 100 balls faced |
+
+Keep match opportunities in mind when comparing totals. A player can score more runs simply by playing more innings.
+
+## Contact
 
 For questions or support, please reach out to:
 
